@@ -151,6 +151,16 @@ namespace thing2 {
 
 # Formatting Style
 
+To aid with formatting style conformance two files are provided, `VisualStudio.c++.settings` which can be directly imported into VisualStudio and `.clang-format` in the top level directory which can be automatically picked up by supporting tools:
+
+ * VSCode https://marketplace.visualstudio.com/items?itemName=xaver.clang-format
+ * VisualStudio https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.ClangFormat#review-details
+ * Resharper++: https://www.jetbrains.com/help/resharper/2017.2/Using_Clang_Format.html
+ * Vim
+    * https://github.com/rhysd/vim-clang-format
+    * https://github.com/chiel92/vim-autoformat
+ * XCode: https://github.com/travisjeffery/ClangFormat-Xcode
+
 ## Functions
 * Functions with no, one, and multiple arguments should look like this:
 ```cpp
